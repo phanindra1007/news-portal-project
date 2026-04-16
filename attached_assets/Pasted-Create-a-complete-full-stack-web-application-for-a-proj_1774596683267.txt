@@ -1,0 +1,77 @@
+Create a complete full-stack web application for a project titled:
+
+"Online News Portal Management System"
+
+The application must include both frontend and backend in one project and be fully functional, modern, and responsive.
+
+TECH STACK:
+- Backend: Node.js with Express.js
+- Frontend: HTML, CSS, JavaScript (Vanilla or EJS templates)
+- Database: Use JSON file or simple in-memory storage (no complex DB needed)
+- Styling: Modern dark theme (black background, red, white, yellow accents)
+- Use clean folder structure
+
+FEATURES TO IMPLEMENT:
+
+1. HOME PAGE
+- Modern navbar with logo and menu (Home, Categories, Latest News, Analytics, Login)
+- Hero section with headline: "Stay Updated with the Latest News"
+- CTA button
+
+2. NEWS MANAGEMENT (CORE MODULE)
+- Ability to add news articles (title, category, description, image URL)
+- Store articles in backend (JSON or array)
+- Display articles dynamically on homepage
+
+3. CATEGORIES MODULE
+- Show categories like Technology, Sports, Business, Health
+- Filter news by category
+
+4. SEARCH & FILTER
+- Search bar to search articles by title
+- Filter dropdown for categories
+
+5. ANALYTICS MODULE
+- Track and display:
+  - Total articles
+  - Total views
+  - Most viewed article
+- Increment views when user clicks "Read More"
+
+6. LATEST NEWS SECTION
+- Grid layout with cards
+- Each card: image, title, short description, views, read more button
+
+7. PAGINATION
+- Show limited articles per page
+- Add Next / Previous buttons
+
+8. FRONTEND DESIGN
+- Fully responsive
+- Card-based UI
+- Smooth hover effects
+- Use Google Fonts (Poppins)
+- Clean spacing and layout
+
+9. BACKEND ROUTES (IMPORTANT)
+- GET / → homepage
+- GET /articles → get all articles
+- POST /articles → add new article
+- GET /articles/:id → view article (increase view count)
+
+10. PROJECT STRUCTURE
+- /public → CSS, JS
+- /views → HTML or EJS files
+- server.js → main backend file
+
+11. ERROR HANDLING
+- Handle invalid routes
+- Show user-friendly error messages
+
+FINAL OUTPUT REQUIREMENTS:
+- The app must run with `node server.js`
+- No errors
+- Clean, well-commented code
+- Ready to run immediately in Replit
+
+Make it look like a real-world professional news website similar to major news platforms.

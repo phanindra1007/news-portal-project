@@ -1,0 +1,16 @@
+packages:
+  "recharts": "For beautiful analytics charts"
+  "framer-motion": "For page transitions and interactive animations"
+  "date-fns": "For formatting article publication dates"
+  "react-hook-form": "For robust form management"
+  "@hookform/resolvers": "For Zod schema validation in forms"
+  "zod": "For defining typed form schemas"
+
+images:
+  - path: "artifacts/news-portal/public/images/hero-bg.png"
+    description: "Dark mode abstract professional news media background with subtle red digital network lines, deep black gradients, cinematic lighting, and a modern sophisticated broadcast feel"
+    aspect_ratio: "16:9"
+
+notes:
+  - Using existing TanStack Query hooks generated from OpenAPI spec at @workspace/api-client-react
+  - Defaulting to a strictly dark theme with red and yellow accents for a premium news aesthetic
